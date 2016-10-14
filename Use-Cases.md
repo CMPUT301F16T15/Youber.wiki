@@ -398,4 +398,930 @@
 
 **Open issues:**
 
+***
 
+**US 01.08.01**
+
+**Use case name:** ConfirmDriverAcceptance
+
+**Participating actors:** Rider, app, driver
+
+**Goal:** Confirm a driver’s acceptance
+
+**Trigger:** Rider selects confirm on a driver
+
+**Precondition:** Request exists, request is accepted, logged in as rider
+
+**Postcondition:** A driver is confirmed
+
+**Basic flow:** 
+
+1. Rider selects option to view open request
+
+2. System displays open request
+
+3. Rider selects a request
+
+4. System displays request details including the acceptance from drivers
+
+5. Rider selects a driver
+
+6. System displays option to see driver detail and to accept driver
+
+7. Rider accepts driver by selecting accept button
+
+8. System marks request as accepted and assigns driver to request
+
+9. System removes other drivers from request detail
+
+**Exceptions:**
+
+2 no request exists
+
+2.1 system tells rider no request exists
+
+2.2 system displays empty open request screen
+
+4 no driver has accepted request
+
+4.1 system only shows request details
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 02.01.01**
+
+**Use case name:** SeeInvolvedRequest
+
+**Participating actors:** Rider, app, driver
+
+**Goal:** Display involved request
+
+**Trigger:** Rider or driver selects option to view request and selects a request
+
+**Precondition:** Request exists, request accepted, logged in as a rider or driver
+
+**Postcondition:** Display a request status
+
+**Basic flow:** 
+
+1. User selects option to view open request
+
+2. System displays open request
+
+3. User selects a request
+
+4. System displays request details
+
+**Exceptions:**
+
+2 no request exists
+
+2.1 system tells user no requests exists
+
+2.2 system displays empty open request screen
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 03.01.01**
+
+**Use case name:** CreateProfile
+
+**Participating actors:** User, app
+
+**Goal:** Create a profile
+
+**Trigger:** User selects sign up button
+
+**Precondition:** User has app
+
+**Postcondition:** Profile with unique username with contact information is created
+
+**Basic flow:** 
+
+1. User opens app
+
+2. System displays welcome screen
+
+3. User selects sign up button
+
+4. System displays sign up screen
+
+5. System prompts for username
+
+6. User inputs a username
+
+7. System prompts for contact information
+
+8. User inputs contact information
+
+9. User selects sign up button
+
+10. System saves profile
+
+11. System returns to welcome screen
+
+
+**Exceptions:**
+
+6 username is not unique
+
+6.1 system tells user username is already taken
+
+6.2 return to step 5
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 03.02.01**
+
+**Use case name:** EditProfile
+
+**Participating actors:** User, app
+
+**Goal:** Edit contact information
+
+**Trigger:** User selects edit button in profile page
+
+**Precondition:** User has a profile, logged in
+
+**Postcondition:** User contact information is updated
+
+**Basic flow:** 
+
+1. User selects option to view their profile
+
+2. System displays user’s profile
+
+3. User selects edit button
+
+4. System makes contact information edittable
+
+5. User enters new contact information
+
+6. User selects save button
+
+7. System saves new contact information
+
+**Exceptions:**
+
+6 no contact information is entered
+
+6.1 system notifies user that contact information is missing
+
+6.2 system returns to step 4
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 03.03.01**
+
+**Use case name:** RetrieveContactInformation
+
+**Participating actors:** User, app
+
+**Goal:** Retrieve a user’s contact information
+
+**Trigger:** User clicks on a username
+
+**Precondition:** Logged in, a username is presented
+
+**Postcondition:** Contact information is displayed from a user
+
+**Basic flow:** 
+
+1. User selects on a username
+
+2. System displays selected user’s contact information
+
+**Exceptions:**
+
+2 profile of selected username is deleted
+
+2.1 system notifies user that selected user does not exists anymore
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 04.01.01**
+
+**Use case name:** DriverSearchByLocation
+
+**Participating actors:** Driver, app
+
+**Goal:** Find all open requests with a start location within a chosen radius from a specified point on the map
+
+**Trigger:** Rider selects search option
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a screen listing all of the open requests that match the search criteria will appear
+
+**Basic flow:** 
+
+1. Driver clicks on search button
+
+2. Driver chooses search by geo-location
+
+3. Driver selects a location on a map, or leaves location as driver’s current location
+
+4. Driver selects a radius within which to perform the search
+
+5. Search is performed on all current open requests
+
+**Exceptions:**
+
+1. There are no open requests 
+
+1.1. Prompt displays saying there are no open requests at this time
+
+1.2. Return to Step 2
+
+2. There are no open requests within the specified area
+
+2.1. Prompt displays saying there are no open requests within your specified area
+
+2.2. Return to step 2
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 04.02.01**
+
+**Use case name:** DriverSearchByKeyword
+
+**Participating actors:** Driver, app
+
+**Goal:** Return a list of requests that match a keyword being used to search
+
+**Trigger:** Rider inputs search keyword and hits OK
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a list of requests matching the keyword is returned, ordered by the distance from the driver’s location
+
+**Basic flow:** 
+
+1. Driver clicks on Search button
+
+2. Driver clicks on Search by keyword
+
+3. Driver inputs keyword to search by
+
+4. Search is performed on all requests matching the keyword
+
+5. List of all requests matching the keyword is shown, sorted by their distance from the driver
+
+**Exceptions:**
+
+1. There are no open requests 
+
+1.1. Prompt displays saying there are no open requests at this time
+
+1.2. Return to Step 2
+
+2. There are no open requests within the specified area
+
+2.1. Prompt displays saying there are no open requests within your specified area
+
+2.2. Return to step 2
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 05.01.01**
+
+**Use case name:** DriverAcceptRequest
+
+**Participating actors:** Driver, app, rider
+
+**Goal:** Accept request made by a rider and accept payment upon completion
+
+**Trigger:** Driver clicks on “Accept Request” and “Accept Payment”
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, request is accepted and payment is transferred from the rider to the driver, and the request is no longer open
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on an open request
+
+3. Driver clicks “Accept” on the request
+
+4. Rider is notified that the request is accepted
+
+5. Upon completion of the request, driver clicks on “Accept Payment”
+
+6. Payment is transferred from the rider to the driver
+
+**Exceptions:**
+
+1. Driver does not wish to fulfill the request for the suggested sum
+
+1.1 Driver denies the request
+
+1.2 Return to step 1
+
+2 Driver does not complete the request
+
+2.1 Request is cancelled
+
+2.2 No payment is transferred from rider to driver
+
+2.3 Return to Step 1
+
+3. Rider has insufficient funds to fulfill suggested payment
+
+3.1 Other means of payment (e.g. credit card) are used (not important in this class)
+
+3.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 05.02.01**
+
+**Use case name:** DriverViewPendingRequests
+
+**Participating actors:** Driver, app
+
+**Goal:** View all requests that a driver has accepted but are still pending confirmation from the rider
+
+**Trigger:** Driver clicks on “View Pending Requests”
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a list of all pending requests is shown to the driver
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on “View Pending Requests” button
+
+3. List of requests is shown to the driver
+
+**Exceptions:**
+
+1. No requests are pending
+
+1.1 Dialog shows up telling the driver that there are no pending requests
+
+1.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 05.03.01**
+
+**Use case name:** DriverViewAcceptedRequestsByRide
+
+**Participating actors:** Driver, app
+
+**Goal:** View a list of requests that have been accepted by both the driver and the rider
+
+**Trigger:** Driver clicks on “View Accepted Requests”
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a list of Accepted requests is shown to the driver
+
+**Basic flow:** 
+
+1. Driver clicks on “View Requests”
+
+2. Driver clicks on “View Accepted Requests”
+
+3. A list of accepted requests are shown to the driver
+
+**Exceptions:**
+
+1. No accepted requests are pending
+
+1.1 Dialog shows up telling the driver that there are no accepted requests available
+
+1.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 05.04.01**
+
+**Use case name:** DriverNotifiedOfRideAcceptance
+
+**Participating actors:** Driver, app, rider
+
+**Goal:** A visual notification that a ride-offer was accepted by the rider
+
+**Trigger:** Acceptance of a ride-offer by a rider
+
+**Precondition:** User is logged in, navigated to the driver section and has already accepted the request in question
+
+**Postcondition:** On success, dialog box pops up saying that Request X has been accepted
+
+**Basic flow:** 
+
+1. Driver is utilizing the app
+
+2. Notification pops up saying that a specific request had been accepted
+
+**Exceptions:**
+
+1. No requests are made
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 08.01.01**
+
+**Use case name:** OfflineDriverViewRequests
+
+**Participating actors:** Driver, app
+
+**Goal:** View requests already accepted while offline
+
+**Trigger:** Driver clicks on “View Accepted Requests" while offline
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a list of accepted requests is shown to the driver
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on View Accepted Requests
+
+**Exceptions:**
+
+1. No requests are accepted
+
+1.1 Dialog pops up saying no accepted requests exist
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 08.02.01**
+
+**Use case name:** OfflineRiderViewRequests
+
+**Participating actors:** Rider, app
+
+**Goal:** View requests that a rider has already made, while offline
+
+**Trigger:** Rider clicks on "View Requests"
+
+**Precondition:** User is logged in and navigated to the rider section
+
+**Postcondition:** On success, a list of all requests made will be visible to the rider
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+**Exceptions:**
+
+1. No requests have been made
+
+1.1 Dialog shows up telling the driver that there are no requests
+
+1.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 08.03.01**
+
+**Use case name:** OfflineRiderAddRequests
+
+**Participating actors:** Rider, app
+
+**Goal:** Add requests while offline that will be sent out when an internet connection is reestablished
+
+**Trigger:** Rider clicks on “Add Requests”
+
+**Precondition:** User is logged in and navigated to the rider section
+
+**Postcondition:** On success, a list of requests will be sent into a queue and sent out once online
+
+**Basic flow:** 
+
+1. Rider clicks on Add Requests button
+
+2. Rider creates a request
+
+3. Request is moved into a queue that will be sent out once online
+
+**Exceptions:**
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 08.04.01**
+
+**Use case name:** OfflineDriverAcceptRequests
+
+**Participating actors:** Driver, app
+
+**Goal:** Accept requests while offline that will be sent out when an internet connection is reestablished
+
+**Trigger:** Driver clicks on “Accept Request” while offline
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, accepted request is moved into a queue and will be sent out to the Driver when internet connection is established
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on a specific request
+
+3. Driver clicks “Accept” on the request
+
+4. Request is sent to a queue 
+
+5. Internet connection is established
+
+6. Request is accepted and sent out to the rider
+
+
+**Exceptions:**
+
+1. No requests are pending
+
+1.1 Dialog shows up telling the driver that there are no pending requests
+
+1.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 10.01.01**
+
+**Use case name:** RiderViewStartEndLocations
+
+**Participating actors:** Rider, app
+
+**Goal:** view start and end locations on a map for a request
+
+**Trigger:** Rider clicks on request and selects “view on map
+
+**Precondition:** User is logged in and navigated to the Rider section
+
+**Postcondition:** On success, start and end locations are shown on the map
+
+**Basic flow:** 
+
+1. Rider clicks on View Requests button
+
+2. Rider clicks on a specific request
+
+3. Rider clicks on view on map button
+
+4. Request  start and end locations are shown on map
+
+**Exceptions:**
+
+1. No requests are made
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 10.02.01**
+
+**Use case name:** DriverViewStartEndLocations
+
+**Participating actors:** Driver, app
+
+**Goal:** view start and end locations on a map for a request
+
+**Trigger:** Driver clicks on request and selects “view on map”
+
+**Precondition:** User is logged in and navigated to the Driver section
+
+**Postcondition:** On success, start and end locations are shown on the map
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on a specific request
+
+3. Driver clicks on view on map button
+
+4. Request  start and end locations are shown on map
+
+**Exceptions:**
+
+1. No requests are made
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 05.02.01**
+
+**Use case name:** DriverViewPendingRequests
+
+**Participating actors:** Driver, app
+
+**Goal:** View all requests that a driver has accepted but are still pending confirmation from the rider
+
+**Trigger:** Driver clicks on “View Pending Requests”
+
+**Precondition:** User is logged in and navigated to the driver section
+
+**Postcondition:** On success, a list of all pending requests is shown to the driver
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. Driver clicks on “View Pending Requests” button
+
+3. List of requests is shown to the driver
+
+**Exceptions:**
+
+1. No requests are pending
+
+1.1 Dialog shows up telling the driver that there are no pending requests
+
+1.2 Return to step 1
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
