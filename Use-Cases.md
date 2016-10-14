@@ -36,19 +36,19 @@
 
 **Exceptions:**
 
-4. If selected pick up location is invalid
+4.0 If selected pick up location is invalid
 
 4.1. system displays error
 
 4.2. return to step 3
 
-5. If selected drop off location is invalid
+5.0 If selected drop off location is invalid
 
 5.1. system displays error
 
 5.2. return to step 5
 
-8. rider does not confirm request
+8.0 rider does not confirm request
 
 8.1. Rider hits cancel
 
@@ -96,7 +96,7 @@
 
 **Exceptions:**
 
-2. No open requests
+2.0 No open requests
 
 2.1 system tells rider there are no open request
 
@@ -146,13 +146,13 @@
 
 **Exceptions:**
 
-2. No request open
+2.0 No request open
 
 2.1 system tells rider no request exists
 
 2.2 system displays empty open request screen
 
-3 no request is accepted
+3.0 no request is accepted
 
 3.1 system shows no request is accepted
 
@@ -210,7 +210,7 @@
 
 **Exceptions:**
 
-2. No request exists
+2.0 No request exists
 
 2.1 system tells rider no request exists
 
@@ -276,7 +276,7 @@
 
 **Exceptions:**
 
-2 no request exists
+2.0 no request exists
 
 2.1 system tells rider no request exists
 
@@ -332,7 +332,7 @@
 
 **Exceptions:**
 
-2. No request exists
+2.0 No request exists
 
 2.1 system tells rider no requests exists
 
@@ -392,7 +392,7 @@
 
 **Exceptions:**
 
-2. No request exists
+2.0 No request exists
 
 2.1 system tells rider no requests exists
 
@@ -454,13 +454,13 @@
 
 **Exceptions:**
 
-2 no request exists
+2.0 no request exists
 
 2.1 system tells rider no request exists
 
 2.2 system displays empty open request screen
 
-4 no driver has accepted request
+4.0 no driver has accepted request
 
 4.1 system only shows request details
 
@@ -510,7 +510,7 @@
 
 **Exceptions:**
 
-2 no request exists
+2.0 no request exists
 
 2.1 system tells user no requests exists
 
@@ -576,7 +576,7 @@
 
 **Exceptions:**
 
-6 username is not unique
+6.0 username is not unique
 
 6.1 system tells user username is already taken
 
@@ -634,7 +634,7 @@
 
 **Exceptions:**
 
-6 no contact information is entered
+6.0 no contact information is entered
 
 6.1 system notifies user that contact information is missing
 
@@ -682,7 +682,7 @@
 
 **Exceptions:**
 
-2 profile of selected username is deleted
+2.0 profile of selected username is deleted
 
 2.1 system notifies user that selected user does not exists anymore
 
@@ -734,13 +734,13 @@
 
 **Exceptions:**
 
-1. There are no open requests 
+1.0 There are no open requests 
 
 1.1. Prompt displays saying there are no open requests at this time
 
 1.2. Return to Step 2
 
-2. There are no open requests within the specified area
+2.0 There are no open requests within the specified area
 
 2.1. Prompt displays saying there are no open requests within your specified area
 
@@ -794,13 +794,13 @@
 
 **Exceptions:**
 
-1. There are no open requests 
+1.0 There are no open requests 
 
 1.1. Prompt displays saying there are no open requests at this time
 
 1.2. Return to Step 2
 
-2. There are no open requests within the specified area
+2.0 There are no open requests within the specified area
 
 2.1. Prompt displays saying there are no open requests within your specified area
 
@@ -856,13 +856,13 @@
 
 **Exceptions:**
 
-1. Driver does not wish to fulfill the request for the suggested sum
+1.0 Driver does not wish to fulfill the request for the suggested sum
 
 1.1 Driver denies the request
 
 1.2 Return to step 1
 
-2 Driver does not complete the request
+2.0 Driver does not complete the request
 
 2.1 Request is cancelled
 
@@ -870,7 +870,7 @@
 
 2.3 Return to Step 1
 
-3. Rider has insufficient funds to fulfill suggested payment
+3.0 Rider has insufficient funds to fulfill suggested payment
 
 3.1 Other means of payment (e.g. credit card) are used (not important in this class)
 
@@ -920,7 +920,7 @@
 
 **Exceptions:**
 
-1. No requests are pending
+1.0 No requests are pending
 
 1.1 Dialog shows up telling the driver that there are no pending requests
 
@@ -970,7 +970,7 @@
 
 **Exceptions:**
 
-1. No accepted requests are pending
+1.0 No accepted requests are pending
 
 1.1 Dialog shows up telling the driver that there are no accepted requests available
 
@@ -1018,7 +1018,7 @@
 
 **Exceptions:**
 
-1. No requests are made
+1.0 No requests are made
 
 **Qualities:**
 
@@ -1062,7 +1062,7 @@
 
 **Exceptions:**
 
-1. No requests are accepted
+1.0 No requests are accepted
 
 1.1 Dialog pops up saying no accepted requests exist
 
@@ -1106,7 +1106,7 @@
 
 **Exceptions:**
 
-1. No requests have been made
+1.0 No requests have been made
 
 1.1 Dialog shows up telling the driver that there are no requests
 
@@ -1206,7 +1206,7 @@
 
 **Exceptions:**
 
-1. No requests are pending
+1.0 No requests are pending
 
 1.1 Dialog shows up telling the driver that there are no pending requests
 
@@ -1258,7 +1258,7 @@
 
 **Exceptions:**
 
-1. No requests are made
+1.0 No requests are made
 
 **Qualities:**
 
@@ -1306,7 +1306,7 @@
 
 **Exceptions:**
 
-1. No requests are made
+1.0 No requests are made
 
 **Qualities:**
 
