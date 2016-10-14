@@ -1,4 +1,4 @@
-**Word** _Definition_
+**Word:** _Definition_
 
 **User:** _A person who opened the app for use_
 
@@ -6,7 +6,7 @@
 
 **Driver:** _A user who has assumed the role of transporting a rider_
 
-**Request:** _Created when a rider desires to be picked up from a location and dropped off at a location_
+**Request:** _Created when a rider desires to be picked up from one location and taken to another_
 
 **Valid location:** _A location that’s accessible by a vehicle and is on a map_ 
 
