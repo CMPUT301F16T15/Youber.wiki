@@ -1,4 +1,4 @@
-**Word:** _Definition_
+# **Word:** _Definition_
 
 **User:** _A person who opened the app for use_
 
