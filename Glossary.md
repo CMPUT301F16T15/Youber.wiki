@@ -1,20 +1,20 @@
 # **Word:** _Definition_
 
-**User:** _A person who opened the app for use_
+**User** _A person who opened the app for use_
 
-**Rider:** _A user who has assumed the role of wanting a ride from a driver_
+**Rider** _A user who has assumed the role of wanting a ride from a driver_
 
-**Driver:** _A user who has assumed the role of transporting a rider_
+**Driver** _A user who has assumed the role of transporting a rider_
 
-**Request:** _Created when a rider desires to be picked up from one location and taken to another_
+**Request** _Created when a rider desires to be picked up from one location and taken to another_
 
-**Valid location:** _A location that’s accessible by a vehicle and is on a map_ 
+**Valid location** _A location that’s accessible by a vehicle and is on a map_ 
 
-**Open request:** _A request that is still active and has not been completed or cancelled_
+**Open request** _A request that is still active and has not been completed or cancelled_
 
-**Closed request:** _A request that has been completed or has been canceled_
+**Closed request** _A request that has been completed or has been canceled_
 
-**Accepted request:** _An open request that has been accepted by a driver_
+**Accepted request** _An open request that has been accepted by a driver_
 
 **Notification** _A visual indication of certain criteria being met or an event occurring_
 
