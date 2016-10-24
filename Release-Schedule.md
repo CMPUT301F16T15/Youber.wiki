@@ -6,7 +6,7 @@
 | **0.0.0**          | **UML Diagram**            | **Project Part 2** | **Oct 24th**|
 | **1.0.0**          | **Basic Activities and navigation between them** |  | **Oct 24th** |
 | **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Oct 24th    |
-| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 4| Oct 26th|
+| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 3| Oct 26th|
 | 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 3 | Oct 30th |
 | 2.1.2| US 01.02.01: As a rider, I want to see current requests I have open. | Project Part 3 | Oct 30th |
 | 2.1.3| US 01.03.01: As a rider, I want to be notified if my request is accepted. | Project Part 3 | Nov 1st |
@@ -14,7 +14,7 @@
 | 2.1.5| US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. | Project Part 3 | Nov 3rd |
 | 2.1.6| US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers. | Project Part 3 | Nov 5th|
 | 2.1.7| US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. | Project Part 3 | Nov 6th|
-| 2.1.8| US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. | Project Part 4 | Nov 8th |
+| 2.1.8| US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. | Project Part 3 | Nov 8th |
 | 2.2.0| US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. | Project Part 3 | Nov 10th|
 | 2.3.1| US 03.01.01: As a user, I want a profile with a unique username and my contact information.| Project Part 3 | Nov 11th|
 | 2.3.2| US 03.02.01: As a user, I want to edit the contact information in my profile.| Project Part 3 | Nov 13th|
