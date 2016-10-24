@@ -15,9 +15,28 @@
 | | US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers. | Project Part 4 | Nov |
 | | US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. | Project Part 4 | Nov |
 | | US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. | Project Part 4 | Nov |
-| **2.5.0**     | **Preliminary Rider and Diver Class** | **Project Part 4**     | **Oct 21st**  |
-| 3.0.0          | Unique User Creation and login, with switch between future rider and driver modes  |  Project Part 4   | Oct 24th      |
-| 4.0.0          | Rider View and Activity Built up to create and manage trip local requests | Project Part 4 | Oct 26th      |
-| 4.5.0          | Driver View and Activity Built up to accept and manage trip local requests | Project Part 4 | Oct 28th      |
-| 5.0.0          | Set up ElasticSearch Database for online requests accessible to rider and drivers | Project Part 5   | Nov 4th      |
-| 6.0.0          | Set up GeoLocation to view request details on map | Project Part 5          | Nov 17th      |
+| | US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. | Project Part 4 | Nov |
+| | US 03.01.01: As a user, I want a profile with a unique username and my contact information. | Nov |
+| | US 03.02.01: As a user, I want to edit the contact information in my profile. | Nov |
+| | US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. | Nov |
+| **3.0.0**     | **Preliminary Rider and Diver Class** | **Project Part 4**     | **Oct 21st**  |
+| | US 04.01.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. | Nov |
+| | US 04.02.01: As a driver, I want to browse and search for open requests by keyword. | Nov |
+| | US 05.01.01: As a driver, I want to accept a request I agree with and accept that offered payment upon completion. | Nov |
+| | US 05.02.01: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. | Nov |
+| | US 05.03.01:  As a driver, I want to see if my acceptance was accepted. | Nov |
+| | US 05.04.01:  As a driver, I want to be notified if my ride offer was accepted. | Nov |
+| | US 08.01.01:  As a driver, I want to see requests that I already accepted while offline. | Nov |
+| | US 08.02.01:  As a rider, I want to see requests that I have made while offline. | Nov |
+| | US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again. | Nov |
+| | US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again. | Nov |
+| **4.0.0**     | **Geolocation Capabilities** | **Project Part 5**     | **Oct 21st**  |
+| | US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request. | Nov |
+| | US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request. | Nov |
+| | US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request. | Nov |
+| | US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request. | Nov |
+
+
+
+
+
