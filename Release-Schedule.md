@@ -4,7 +4,7 @@
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
 | **0.0.0**          | **UML Diagram**            | **Project Part 2** | **Oct 24th**|
-| **1.0.0**          | **Basic Activities and navigation between them** |  |  |
+| **1.0.0**          | **Basic Activities and navigation between them** |  | **Oct 24th** |
 | **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Oct 24th    |
 | 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 4| Oct 26th|
 | 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 3 | Oct 30th |
@@ -30,8 +30,12 @@
 | 3.2.2| US 08.02.01:  As a rider, I want to see requests that I have made while offline. | Project Part 4| Nov 23rd|
 | 3.2.3| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 4 | Nov 24th|
 | 3.2.4| US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again.| Project Part 4 | Nov 25th |
-| 3.3.1| US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request.| Project Part 4| | Nov 26th|
-| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4| | Nov 27th|
+| 3.3.1| US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request.| Project Part 4 | Nov 26th|
+| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Nov 27th|
 | **4.0.0**     | **Geolocation Capabilities** | **Project Part 5**     | **Nov 28th**  |
+
+
+
+
 
 
