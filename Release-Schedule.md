@@ -3,8 +3,8 @@
 
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
-| **0.0.0**          | **UML Diagram**            | **Project Part 2** | **Oct 24th**|
-| **1.0.0**          | **Basic Activities and navigation between them** |  | **Oct 24th** |
+| **0.0.0**          | **UML Diagram**            | **Project Part 3** | **Oct 24th**|
+| **1.0.0**          | **Basic Activities and navigation between them** | **Project Part 3** | **Oct 24th** |
 | **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Oct 24th    |
 | 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 3| Oct 26th|
 | 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 3 | Oct 30th |
