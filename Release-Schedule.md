@@ -3,11 +3,11 @@
 
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
-| **0.0.0**          | **UML Diagram**            | **Project Part 3** | **Oct 24th**|
-| **1.0.0**          | **Basic Activities and navigation between them** | **Project Part 3** | **Oct 24th** |
-| **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Oct 24th    |
-| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 3| Oct 26th|
-| 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 3 | Oct 30th |
+| **0.0.0**      | **Prototype UML Diagram**            | **Project Part 3** | Completed |
+| **1.0.0**      | **Basic Activities and navigation between them** | **Project Part 3** | Completed |
+| **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Completed |
+| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 3| Completed |
+| 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 4 | Completed |
 | 2.1.2| US 01.02.01: As a rider, I want to see current requests I have open. | Project Part 3 | Oct 30th |
 | 2.1.3| US 01.03.01: As a rider, I want to be notified if my request is accepted. | Project Part 3 | Nov 1st |
 | 2.1.4| US 01.04.01: As a rider, I want to cancel requests. | Project Part 3 | Nov 2nd |
