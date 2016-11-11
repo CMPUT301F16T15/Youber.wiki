@@ -1,12 +1,17 @@
 # Release Schedule Plan
 ### This is a planning tool and is subject to change as project progresses   
 
+### Project Part 3
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
 | **0.0.0**      | **Prototype UML Diagram**            | **Project Part 3** | Completed |
 | **1.0.0**      | **Basic Activities and navigation between them** | **Project Part 3** | Completed |
 | **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Completed |
-| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 3| Completed |
+
+### Project Part 4
+| Release Number | Description            | Project Part  | Planned Date  |
+| -------------- | ---------------------- | ------------- | ------------- |
+| 2.0.1| Layout of Activites: Login, Requests, Map View User Profile |Project Part 4| Completed |
 | 2.1.1| US 01.01.01: As a rider, I want to request rides between two locations | Project Part 4 | Completed |
 | 2.3.1| US 03.01.01: As a user, I want a profile with a unique username and my contact information.| Project Part 4 | Completed |
 | 2.3.2| US 03.02.01: As a user, I want to edit the contact information in my profile.| Project Part 4 | Completed |
@@ -36,7 +41,6 @@
 | 3.2.4| US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again.| Project Part 4 | Nov 25th |
 | 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Nov 27th|
 | **4.0.0**     | **Geolocation Capabilities** | **Project Part 5**     | **Nov 28th**  |
-
 
 
 
