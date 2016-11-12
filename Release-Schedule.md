@@ -3,9 +3,9 @@ This is a planning tool and is subject to change as project progresses.
 ### Project Part 3
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
-| **0.0.0**      | **Prototype UML Diagram**            | **Project Part 3** | Completed |
-| **1.0.0**      | **Basic Activities and navigation between them** | **Project Part 3** | Completed |
-| **2.0.0**      | **Preliminary Request Class and User Class** | **Project Part 3**        | Completed |
+| 0.0.0      | Prototype UML Diagram**            | Project Part 3 | Completed |
+| 1.0.0      | Basic Activities and navigation between them | Project Part 3 | Completed |
+| 2.0.0     | Preliminary Request Class and User Class** | Project Part 3  | Completed |
 
 ### Project Part 4
 | Release Number | Description            | Project Part  | Planned Date  |
