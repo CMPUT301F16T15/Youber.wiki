@@ -23,3 +23,7 @@ User Answer: davidivad, http://stackoverflow.com/users/5195127/davidivad <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
 <br>
 https://developer.android.com/reference/android/location/Location.html<br>
+
+##Other
+Online distance calculator for distance between two locations (used for test case values) <br>
+http://www.movable-type.co.uk/scripts/latlong.html<br>
