@@ -1,5 +1,4 @@
-# Release Schedule Plan
-### This is a planning tool and is subject to change as project progresses   
+This is a planning tool and is subject to change as project progresses.
 
 ### Project Part 3
 | Release Number | Description            | Project Part  | Planned Date  |
