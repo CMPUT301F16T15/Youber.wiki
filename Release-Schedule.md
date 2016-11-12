@@ -19,7 +19,7 @@
 | 2.3.3| US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. | Project Part 4 | Completed |
 | 2.1.6| US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers. | Project Part 4 | Completed |
 | 2.1.5| US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. | Project Part 4 | Completed |
-| 2.1.2| US 01.02.01: As a rider, I want to see current requests I have open. | Project Part 4 | Completedish (shows all requests!) |
+| 2.1.2| US 01.02.01: As a rider, I want to see current requests I have open. | Project Part 4 | Completed |
 | 2.2.0| US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. | Project Part 4 | Completed |
 | 3.3.1| US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request.| Project Part 4 | Nov 26th|
 
