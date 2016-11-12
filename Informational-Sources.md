@@ -1,6 +1,3 @@
-#Informational Sources:
-
-
 ##Github
 Original User: Joshua Charles Campbell, https://github.com/joshua2ua <br>
 From User: Ian Watts, https://github.com/watts1 <br>
