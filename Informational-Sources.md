@@ -26,9 +26,8 @@ User Edited: mndrix, http://stackoverflow.com/users/174463/mndrix <br>
 <br>
 
 ##Android
+Dialogs <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
-<br>
-https://developer.android.com/reference/android/location/Location.html<br>
 
 ##Other
 Online distance calculator for distance between two locations (used for test case values) <br>
