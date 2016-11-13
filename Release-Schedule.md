@@ -22,11 +22,12 @@ This is a planning tool and is subject to change as project progresses.
 | 3.3.1| US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request.| Project Part 4 | Completed |
 | 2.1.5| US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. | Project Part 4 | Completed|
 | 3.0.2| US 04.02.01: As a driver, I want to browse and search for open requests by keyword.| Project Part 4 | Completed |
-| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Completed |
+| 3.3.2| US 04.01.01:  As a driver, I want to browse and search for open requests by geo-location.| Project Part 4 | Completed |
 
 ### Project Part 5
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
+| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Nov 18th |
 | 3.1.2| US 05.02.01: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.| Project Part 5 | Nov 18th |
 | 2.1.8| US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. | Project Part 5 | Nov 18th |
 | 2.1.7| US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. | Project Part 5 | Nov 18th |
