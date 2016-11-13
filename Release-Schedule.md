@@ -20,9 +20,9 @@ This is a planning tool and is subject to change as project progresses.
 | 2.1.2| US 01.02.01: As a rider, I want to see current requests I have open. | Project Part 4 | Completed |
 | 2.2.0| US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in. | Project Part 4 | Completed |
 | 3.3.1| US 10.01.01:  As a rider, I want to specify a start and end geo locations on a map for a request.| Project Part 4 | Completed |
-| 2.1.5| US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. | Project Part 4 | Completed (bug in Email) |
-| 3.0.2| US 04.02.01: As a driver, I want to browse and search for open requests by keyword.| Project Part 4 | Nov 14th |
-| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Nov 14th |
+| 2.1.5| US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request. | Project Part 4 | Completed|
+| 3.0.2| US 04.02.01: As a driver, I want to browse and search for open requests by keyword.| Project Part 4 | Completed |
+| 3.3.2| US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 4 | Completed |
 
 ### Project Part 5
 | Release Number | Description            | Project Part  | Planned Date  |
@@ -36,5 +36,5 @@ This is a planning tool and is subject to change as project progresses.
 | 3.1.4| US 05.04.01:  As a driver, I want to be notified if my ride offer was accepted.| Project Part 5 | Nov 21st|
 | 3.2.1| US 08.01.01:  As a driver, I want to see requests that I already accepted while offline.| Project Part 5 | Nov 26th |
 | 3.2.2| US 08.02.01:  As a rider, I want to see requests that I have made while offline. | Project Part 5 | Nov 26th|
-| 3.2.3| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 5 | Nov 26th|
+| 3.2.3| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 5 | Nov 26th |
 | 3.2.4| US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again.| Project Part 5 | Nov 26th |
