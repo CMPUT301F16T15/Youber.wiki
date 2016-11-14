@@ -37,7 +37,7 @@ User Answer: Denny Sharma, http://stackoverflow.com/users/2756297/denny-sharma<b
 User Edited: mndrix, http://stackoverflow.com/users/174463/mndrix <br>
 <br>
 Parcelable<br>
-Question: http://stackoverflow.com/questions/2139134/how-to-send-an-object-from-one-android-activity-to-another-using-intents
+Question: http://stackoverflow.com/questions/2139134/how-to-send-an-object-from-one-android-activity-to-another-using-intents<br>
 User Answer: Jeremy Logan, http://stackoverflow.com/users/76835/jeremy-logan <br>
 <br>
 Maps<br>
