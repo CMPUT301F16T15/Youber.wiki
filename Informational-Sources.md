@@ -1,4 +1,16 @@
 ##Github
+General MVC Structure <br>
+User: Abram Hindle, https://github.com/abramhindle <br>
+License: GNU General Public License <br>
+https://github.com/abramhindle/student-picker <br>
+<br>
+
+Elasticsearch, Jest <br>
+Organization: Searchly, https://github.com/searchbox-io <br>
+License: Apache License, Version 2.0 <br>
+https://github.com/searchbox-io/Jest/tree/master/jest<br>
+<br>
+
 Original User: Joshua Charles Campbell, https://github.com/joshua2ua <br>
 From User: Ian Watts, https://github.com/watts1 <br>
 CMPUT 301 Labs: https://github.com/watts1/lonelyTwitter <br>
