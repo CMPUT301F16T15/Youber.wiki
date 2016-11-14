@@ -13,6 +13,8 @@ Original User: Joshua Charles Campbell, https://github.com/joshua2ua <br>
 From User: Ian Watts, https://github.com/watts1 <br>
 CMPUT 301 Labs: https://github.com/watts1/lonelyTwitter <br>
 <br>
+
+##StackOverFlow
 Taking a hashmap and creating an arrayList from their values<br>
 Question: http://stackoverflow.com/questions/10780111/converting-hashmap-to-arraylist <br>
 User Answer: Jon Skeet, http://stackoverflow.com/users/22656/jon-skeet <br>
@@ -34,7 +36,14 @@ Question: http://stackoverflow.com/questions/4275678/how-to-make-phone-call-usin
 User Answer: Denny Sharma, http://stackoverflow.com/users/2756297/denny-sharma<br>
 User Edited: mndrix, http://stackoverflow.com/users/174463/mndrix <br>
 <br>
-
+Parcelable<br>
+Question: http://stackoverflow.com/questions/2139134/how-to-send-an-object-from-one-android-activity-to-another-using-intents
+User Answer: Jeremy Logan, http://stackoverflow.com/users/76835/jeremy-logan <br>
+<br>
+Maps<br>
+Question: http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception<br>
+User Answers: Yubaraj Poudel, http://stackoverflow.com/users/4670837/yubaraj-poudel<br>
+<br>
 ##Android
 Dialogs <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
