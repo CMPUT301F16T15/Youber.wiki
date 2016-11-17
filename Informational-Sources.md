@@ -47,6 +47,8 @@ User Answers: Yubaraj Poudel, http://stackoverflow.com/users/4670837/yubaraj-pou
 Notification Service<br>
 Question: http://stackoverflow.com/questions/20501225/using-service-to-run-background-and-create-notification<br>
 User Answer: Konstantin Loginov, http://stackoverflow.com/users/1658267/konstantin-loginov<br>
+<br>
+http://stackoverflow.com/questions/2620444/how-to-prevent-a-dialog-from-closing-when-a-button-is-clicked<br>
 ##Android
 Dialogs <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
