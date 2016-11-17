@@ -44,6 +44,9 @@ Maps<br>
 Question: http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception<br>
 User Answers: Yubaraj Poudel, http://stackoverflow.com/users/4670837/yubaraj-poudel<br>
 <br>
+Notification Service<br>
+Question: http://stackoverflow.com/questions/20501225/using-service-to-run-background-and-create-notification<br>
+User Answer: Konstantin Loginov, http://stackoverflow.com/users/1658267/konstantin-loginov<br>
 ##Android
 Dialogs <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
