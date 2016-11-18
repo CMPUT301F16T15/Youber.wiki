@@ -46,5 +46,5 @@ This is a planning tool and is subject to change as project progresses.
 | 5.3.2| US 05.04.01:  As a driver, I want to be notified if my ride offer was accepted.| Project Part 5 | Nov 24th|
 | 5.4.0| US 08.01.01:  As a driver, I want to see requests that I already accepted while offline.| Project Part 5 | Nov 24th |
 | 5.4.1| US 08.02.01:  As a rider, I want to see requests that I have made while offline. | Project Part 5 | Nov 24th|
-| 5.5.0| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 5 | Nov 28th |
+| 5.5.0| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 5 | Complete |
 | 5.5.1| US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again.| Project Part 5 | Nov 28th |
