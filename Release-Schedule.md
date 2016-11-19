@@ -27,7 +27,7 @@ This is a planning tool and is subject to change as project progresses.
 ### Project Part 5 Surprise Requirements!! Cluster 2
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
-| 4.0.0| US 1.09.01: As a rider, I should see a description of the driver's vehicle.| Project Part 5 | Nov 17th |
+| 4.0.0| US 1.09.01: As a rider, I should see a description of the driver's vehicle.| Project Part 5 | Completed |
 | 4.0.1| US 03.04.01: As a driver, in my profile I can provide details about the vehicle I drive. | Project Part 5 | Complete |
 | 4.1.0| US 04.03.01: As a driver, I should be able filter request searches by price per KM and price. | Project Part 5 | Nov 17th |
 | 4.1.1| US 04.04.01: As a driver, I should be able to see the addresses of the requests. | Project Part 5 | Nov 17th |
