@@ -19,10 +19,6 @@ Taking a hashmap and creating an arrayList from their values<br>
 Question: http://stackoverflow.com/questions/10780111/converting-hashmap-to-arraylist <br>
 User Answer: Jon Skeet, http://stackoverflow.com/users/22656/jon-skeet <br>
 <br>
-Finding distance between two locations<br>
-Question: http://stackoverflow.com/questions/3694380/calculating-distance-between-two-points-using-latitude-longitude-what-am-i-doi<br>
-User Answer: David George, http://stackoverflow.com/users/502162/david-george <br>
-<br>
 Rounding off double to specific decimal places <br>
 Question: http://stackoverflow.com/questions/8137218/trim-double-to-2-decimal-places <br>
 User Answer: davidivad, http://stackoverflow.com/users/5195127/davidivad <br>
@@ -48,7 +44,21 @@ Notification Service<br>
 Question: http://stackoverflow.com/questions/20501225/using-service-to-run-background-and-create-notification<br>
 User Answer: Konstantin Loginov, http://stackoverflow.com/users/1658267/konstantin-loginov<br>
 <br>
-http://stackoverflow.com/questions/2620444/how-to-prevent-a-dialog-from-closing-when-a-button-is-clicked<br>
+Prevent dialog from closing until a condition is met <br>
+Question: http://stackoverflow.com/questions/2620444/how-to-prevent-a-dialog-from-closing-when-a-button-is-clicked<br>
+User Answer: Tom Bollwitt, http://stackoverflow.com/users/976858/tom-bollwitt<br>
+User Edited: Bugs Happen, http://stackoverflow.com/users/1708390/bugs-happen<br>
+<br>
+Change List View Item Colour<br>
+Question:http://stackoverflow.com/questions/20809272/android-change-listview-item-text-color<br>
+User Answer: Adnan Mulla, http://stackoverflow.com/users/1542720/adnan-mulla<br>
+User Edited: Sjas, http://stackoverflow.com/users/805284/sjas<br>
+<br>
+Check if base class is an instance of subclass<br>
+Question: http://stackoverflow.com/questions/4584541/check-if-a-class-is-subclass-of-another-class-in-java<br>
+User Answer: Sean Patrick Floyd, http://stackoverflow.com/users/342852/sean-patrick-floyd <br>
+User Edited: trss, http://stackoverflow.com/users/804616/trss<br>
+<br>
 ##Android
 Dialogs <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
@@ -58,9 +68,6 @@ Maps<br>
 Android Application Development Tutorial series by thenewboston<br>
 Tutorial 131-144 <br>
 Link to Tutorial 131: https://www.youtube.com/watch?v=8eRo2yOEAOs<br>
-<br>
-Online distance calculator for distance between two locations (used for test case values) <br>
-http://www.movable-type.co.uk/scripts/latlong.html<br>
 <br>
 Regex<br>
 https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html<br>
