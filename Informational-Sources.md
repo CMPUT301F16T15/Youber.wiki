@@ -59,6 +59,11 @@ Question: http://stackoverflow.com/questions/4584541/check-if-a-class-is-subclas
 User Answer: Sean Patrick Floyd, http://stackoverflow.com/users/342852/sean-patrick-floyd <br>
 User Edited: trss, http://stackoverflow.com/users/804616/trss<br>
 <br>
+**Make a button invisible in Android**<br>
+Question: http://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-or-make-it-invisible-in-android<br>
+User Answer: Konstantin Burov, http://stackoverflow.com/users/272824/konstantin-burov<br>
+User Edited: gregschlom, http://stackoverflow.com/users/365596/gregschlom<br>
+<br>
 ##Android
 **Dialogs** <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
