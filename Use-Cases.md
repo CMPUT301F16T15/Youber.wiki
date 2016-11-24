@@ -1325,3 +1325,249 @@
 **Open issues:**
 
 ***
+
+**US 1.09.01**
+
+**User Story:** As a rider, I should see a description of the driver's vehicle
+
+**Use case name:** RiderViewDriverVehicleDescription
+
+**Participating actors:** Rider, app
+
+**Goal:** view description of a driver's vehicle
+
+**Trigger:** Rider clicks on driver name
+
+**Precondition:** User is logged in as a Rider and navigated to the View Requests page
+
+**Postcondition:** On success, driver's vehicle description is displayed
+
+**Basic flow:** 
+
+1. Rider clicks on a specific request
+
+2. Rider clicks on a specific driver's name
+
+3. Driver's information, including a description of their vehicle is displayed to the rider
+
+**Exceptions:**
+
+1.0 No requests are made
+
+3.0 Driver has not added a description of their vehicle
+
+3.1 Rider can return to the list of requests and select another driver
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 03.04.01**
+
+**User Story:** As a driver, in my profile I can provide details about the vehicle I drive
+
+**Use case name:** DriverAddVehicleDescription
+
+**Participating actors:** Driver, app
+
+**Goal:** add description of your vehicle
+
+**Trigger:** Driver clicks on Edit Vehicle Info button
+
+**Precondition:** User is logged in as a Driver and navigated to the Profile page
+
+**Postcondition:** On success, driver's vehicle description is saved to the profile
+
+**Basic flow:** 
+
+1. Driver clicks on Edit Vehicle Info button
+
+2. Driver enters the Make, Model, Colour and Year of their vehicle
+
+3. Driver clicks on Save Vehicle Info button
+
+4. Information is saved to the driver's profile via elastic search
+
+**Exceptions:**
+
+3.0 Driver has not entered requisite information into the text fields
+
+3.1 Driver is notified to fill the required fields
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 04.03.01**
+
+**User Story:** As a driver, I should be able filter request searches by price per KM and price.
+
+**Use case name:** DriverFilterRequestByPrice
+
+**Participating actors:** Driver, app
+
+**Goal:** filter request searches by price per kilometre and price
+
+**Trigger:** Driver clicks on the search button
+
+**Precondition:** User is logged in as a Driver and navigated to the Map Activity
+
+**Postcondition:** On success, a list of requests matching the chosen search criteria is shown
+
+**Basic flow:** 
+
+1. Driver enters a specific price or price per km
+
+2. Driver clicks on search button
+
+3. A list of matching requests is shown
+
+**Exceptions:**
+
+1.0 Driver did not enter valid prices (i.e. a negative value)
+
+3.0 No requests matching the search criteria exist
+
+3.1 Empty list is shown to the driver
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 04.04.01**
+
+**User Story:** As a driver, I should be able to see the addresses of the requests.
+
+**Use case name:** DriverSeeRequestAddress
+
+**Participating actors:** Driver, app
+
+**Goal:** See the addresses for a request
+
+**Trigger:** Driver clicks on the View Requests button
+
+**Precondition:** User is logged in as a Driver
+
+**Postcondition:** On success, a list of requests with their addresses is shown
+
+**Basic flow:** 
+
+1. Driver clicks on View Requests button
+
+2. A list of requests along with their addresses is shown to the Driver
+
+**Exceptions:**
+
+1.0 There are no requests to view
+
+1.1 An empty list is shown to the Driver
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
+
+***
+
+**US 04.05.01**
+
+**User Story:** As a driver, I should be able to search by address or nearby an address.
+
+**Use case name:** DriverSearchByAddress
+
+**Participating actors:** Driver, app
+
+**Goal:** Return a list of requests within a specified range of a given address
+
+**Trigger:** Driver clicks on the Search button
+
+**Precondition:** User is logged in as a Driver and navigated to the Map
+
+**Postcondition:** On success, a list of requests within the specified address range is returned
+
+**Basic flow:** 
+
+1. Driver enters an address and a distance to search by
+
+2. The driver clicks on the Search button
+
+3. A list that matches the input criteria is returned and shown to the Driver
+
+**Exceptions:**
+
+1.0 Driver enters an invalid address or range
+
+1.1 Driver is notified to input a new address/range
+
+3.0 No requests matching the given address/range exist
+
+3.1 An empty list is shown to the Driver
+
+**Qualities:**
+
+**Constraints:**
+
+**Real map:**
+
+**Includes:**
+
+**Extends:**
+
+**Related artifacts:**
+
+**Notes:**
+
+**Open issues:**
