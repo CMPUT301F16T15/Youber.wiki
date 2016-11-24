@@ -64,6 +64,10 @@ Question: http://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-o
 User Answer: Konstantin Burov, http://stackoverflow.com/users/272824/konstantin-burov<br>
 User Edited: gregschlom, http://stackoverflow.com/users/365596/gregschlom<br>
 <br>
+**Make multiple textViews scrollable**
+Question: http://stackoverflow.com/questions/8387142/multiple-textviews-in-a-scrollview<br>
+User Answer: Chris Cashwell, http://stackoverflow.com/users/493749/chris-cashwell<br>
+<br>
 ##Android
 **Dialogs** <br>
 https://developer.android.com/guide/topics/ui/dialogs.html#CustomLayout <br>
