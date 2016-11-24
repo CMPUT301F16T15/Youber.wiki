@@ -37,7 +37,7 @@ This is a planning tool and is subject to change as project progresses.
 | Release Number | Description            | Project Part  | Planned Date  |
 | -------------- | ---------------------- | ------------- | ------------- |
 | 5.0.0 | US 10.02.01:  As a driver, I want to view start and end geo locations on a map for a request.| Project Part 5 | Completed |
-| 5.1.0| US 05.02.01: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.| Project Part 5 | Nov 21st |
+| 5.1.0| US 05.02.01: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.| Project Part 5 | Completed |
 | 5.2.0| US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. | Project Part 5 | Completed |
 | 5.2.1| US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment. | Project Part 5 | Completed |
 | 5.2.2| US 05.01.01: As a driver, I want to accept a request I agree with and accept that offered payment upon completion.| Project Part 5 | Completed|
