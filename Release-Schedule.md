@@ -48,3 +48,11 @@ This is a planning tool and is subject to change as project progresses.
 | 5.4.1| US 08.02.01:  As a rider, I want to see requests that I have made while offline. | Project Part 5 | Completed |
 | 5.5.0| US 08.03.01:  As a rider, I want to make requests that will be sent once I get connectivity again.| Project Part 5 | Completed |
 | 5.5.1| US 08.04.01:  As a driver, I want to accept requests that will be sent once I get connectivity again.| Project Part 5 | Completed |
+
+### Project Part 6
+| Release Number | Description            | Project Part  | Planned Date  |
+| -------------- | ---------------------- | ------------- | ------------- |
+| 6.0.0 | As a user, have passwords and encryption |Project Part 6| Dec 2nd, 2016 |
+| 6.1.0 | As a rider, I want to create requests by address |Project Part 6| Dec 2nd, 2016 |
+| 6.2.0 | As a driver, searching by address given radius option |Project Part 6| Dec 2nd, 2016 |
+| 6.3.0 | Allow maps to be useable offline (saving map tiles) | Project Part 6 | Dec 9th, 2016 |
