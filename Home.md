@@ -2,4 +2,4 @@
 Welcome to the Youber wiki!<br>
 A transport taxi app
 
-_Special thanks to Zakiya Kudos for helping design the logo!_
+_Special thanks to Zakiya Kudoos for helping design the logo!_
