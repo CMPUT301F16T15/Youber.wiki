@@ -56,3 +56,4 @@ This is a planning tool and is subject to change as project progresses.
 | 6.1.0 | As a rider, I want to create requests by address |Project Part 6| Dec 2nd, 2016 |
 | 6.2.0 | As a driver, searching by address given radius option |Project Part 6| Dec 2nd, 2016 |
 | 6.3.0 | Allow maps to be useable offline (saving map tiles) | Project Part 6 | Dec 9th, 2016 |
+| 6.4.0 | As a rider, I want to have alternative payment options | Project Part 6 | Dec 9th, 2016 |
