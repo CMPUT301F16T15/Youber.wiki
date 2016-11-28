@@ -57,3 +57,6 @@ This is a planning tool and is subject to change as project progresses.
 | 6.2.0 | As a driver, searching by address given radius option |Project Part 6| Dec 2nd, 2016 |
 | 6.3.0 | Allow maps to be useable offline (saving map tiles) | Project Part 6 | Dec 9th, 2016 |
 | 6.4.0 | As a rider, I want to have alternative payment options | Project Part 6 | Dec 9th, 2016 |
+| 6.5.0 | As a rider, I want to see some summary rating of the drivers who accepted my offers | Project Part 6 | Dec 13th, 2016 |
+| 6.6.0 | As a rider, I want to rate a driver for his/her service (1-5) | Project Part 6 | Dec 13th, 2016 |
+
