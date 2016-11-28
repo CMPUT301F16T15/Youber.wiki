@@ -8,6 +8,7 @@
 *** "UML Diagram":https://github.com/CMPUT301F16T15/Youber/wiki/UML
 *** "Release Schedule":https://github.com/CMPUT301F16T15/Youber/wiki/Release-Schedule
 *** "Glossary":https://github.com/CMPUT301F16T15/Youber/wiki/Glossary
+*** "Demo Video":https://github.com/CMPUT301F16T15/Youber/wiki/Youber-Demo-Movie
 ** Licensing and Sources
 *** "License":https://github.com/CMPUT301F16T15/Youber/wiki/License
 *** "Informational Sources":https://github.com/CMPUT301F16T15/Youber/wiki/Informational-Sources
