@@ -1,6 +1,6 @@
 Youber Demo Script:
 
-GENERAL USER AND RIDER
+**GENERAL USER AND RIDER** <br>
 Have 3 emulators running (two will be on stand by until the offline stuff / rider driver)
 
 Show login as not yet created user
@@ -37,7 +37,7 @@ go to requests view
 * click view on map (show it again but for driver later)
 * option to cancel, click it
 
-GENERAL DRIVER
+**GENERAL DRIVER** <br>
 Switch User: to driver
 * add Vehicle info
 
@@ -45,7 +45,7 @@ back to map
 * show how you can search for an open request (with the ones populated on es) by address, geolocation, keyword
 * show the filters of price and price/km
 
-INTERACTION BACK AND FORTH
+**INTERACTION BACK AND FORTH** <br>
 A) Log off to another rider user with enough data
 * navigate to view requests and show the open request
 * go back to map
@@ -89,7 +89,7 @@ B) Selected Driver
 C) Not selected driver
 * Show the request is gone from their list
 
-COMPLETION
+**COMPLETION** <br>
 A) Rider
 * clicks on the request to make payment
 
