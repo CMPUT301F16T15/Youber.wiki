@@ -7,90 +7,69 @@ Show login as not yet created user (aaron)
 * dialog to sign up pops up
 * click the sign up
 
-Sign Up: Try to sign up with nothing but see invalid fields
+Sign Up:
 * fill in necessary user information
 * create new user
 
 And it auto logs you in
 * click on rider
-* click on profile to show that is is for sure the new user
-* show how you can save info but not username (maybe change name)
+* click on profile
+* save new Name
 
-LOGIN TO EXISTING RIDER (reem)
+LOGIN TO EXISTING RIDER (jess)
 Now we want to show making a request
-* show request view (1 open)
+* show request view (1 accepted "close by uni")
 
 go back to map
-* try to create a new request without points (invalid)
-* click on map, show clear map option
-* click on two points and create a new request
-* explain the dialog (price estimated, and distance)
+* create a new request
 * fill in fields GO OFFLINE
 * create one, go to request view (grey)
 * go online and see it now not grey
 
 go to requests view to delete new one
-* see open request there
-* click on it to go into detail
-* show all info
-* more options
-* click view on map (show it again but for driver later)
-* option to cancel, click it
+* click on OPEN into detail
+* click more options
+* click cancel
 
 **GENERAL DRIVER** <br>
-Switch User: to driver (tyler)
+Switch User: to driver (reem)
 * look at vehicle info
 
 back to map
-* show how you can search for an open request (with the ones populated on es) by keyword, address, geolocation keyword
-* show the filters of price (0, 5) and price/km (0, 50)
+* show how you can search for an open request
+**address:river valley mayfair
+*** price filter: 0 - 5
+*** price/km filter: 0-50
+**keyword: uni
+**geolocation: click in the center by the circle area
 
 **INTERACTION BACK AND FORTH** <br>
-B) Driver
-* on the open request
+B) Reem
+* click into request
 * click on rider username
-* show call and email (explain it works on real phone)
-* click view on map showing driver can do it too
+* show call and email
+* click view on map
+* AIRPLANE MODE
 * Click “offer ride”
-* look at their request view
+* look at request view (grey)
+* go online
 
-A) Rider
-* refresh it! to see notification and change
-* click notification (explain the flow)
+A) Rider - jess
+* refresh it!
 * click on the request
-* click on the driver to see info
+* click on the driver to see info (vehicle)
+* select reem
 
-C)  Driver Offline
-* log in and search for that request too
-* click on it and then go on airplane mode
-* click on offer rider
-* go to request view and see the grey
+B) reem
+* Refresh view and see rider selected
 
-A) Rider
-* refresh, nothing changed
+C) Jess
+* make payment
 
-C) Driver Offline
-* go online and get it to send
-* look at their request view list
+A) reem
+* accept payment
 
-A) Rider
-* refresh and see it there both drivers!
-* select one driver (status change and colour)
+B) jess
+* clicks on the request and see completed!!!!
 
-B) Selected Driver
-* Refresh their view and see that its yellow! and notification
-
-C) Not selected driver
-* Show the request is gone from their list
-
-**COMPLETION** <br>
-A) Rider
-* clicks on the request to make payment
-
-B) Driver
-* clicks on the request and see its paid
-* accept the payment
-* green
-
-A) Rider
-* show green!
+LOG OUT BOTH TA-DA
