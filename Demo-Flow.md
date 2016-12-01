@@ -1,14 +1,14 @@
 Youber Demo Script:
 
 **GENERAL USER AND RIDER** <br>
-Have 3 emulators running (two will be on stand by until the offline stuff / rider driver)
+Have 2 emulators running (rider/driver)
 
-Show login as not yet created user
+Show login as not yet created user (aaron)
 * dialog to sign up pops up
 * click the sign up
 
 Sign Up: Try to sign up with nothing but see invalid fields
-* fill in new user information
+* fill in necessary user information
 * create new user
 
 And it auto logs you in
@@ -16,20 +16,20 @@ And it auto logs you in
 * click on profile to show that is is for sure the new user
 * show how you can save info but not username (maybe change name)
 
+LOGIN TO EXISTING RIDER (reem)
 Now we want to show making a request
-* show request view (no requests as expected)
+* show request view (1 open)
 
 go back to map
 * try to create a new request without points (invalid)
 * click on map, show clear map option
 * click on two points and create a new request
 * explain the dialog (price estimated, and distance)
-* try to create one without fields filled
-* fill in fields and create a request
-* Offline create one, go to request view (grey)
+* fill in fields GO OFFLINE
+* create one, go to request view (grey)
 * go online and see it now not grey
 
-go to requests view
+go to requests view to delete new one
 * see open request there
 * click on it to go into detail
 * show all info
@@ -38,22 +38,16 @@ go to requests view
 * option to cancel, click it
 
 **GENERAL DRIVER** <br>
-Switch User: to driver
-* add Vehicle info
+Switch User: to driver (tyler)
+* look at vehicle info
 
 back to map
-* show how you can search for an open request (with the ones populated on es) by address, geolocation, keyword
-* show the filters of price and price/km
+* show how you can search for an open request (with the ones populated on es) by keyword, address, geolocation keyword
+* show the filters of price (0, 5) and price/km (0, 50)
 
 **INTERACTION BACK AND FORTH** <br>
-A) Log off to another rider user with enough data
-* navigate to view requests and show the open request
-* go back to map
-B) In other emulator log in to driver that has the accepted by driver
-C) In other log in to driver thats going to be offline
-
-B) Driver online
-* go to Map and then go search by keyword A’s open request
+B) Driver
+* on the open request
 * click on rider username
 * show call and email (explain it works on real phone)
 * click view on map showing driver can do it too
